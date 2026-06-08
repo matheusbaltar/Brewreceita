@@ -1,4 +1,4 @@
-# SGTA — Sistema de Gerenciamento de Receitas Cervejeiras
+# Brewreceitas
 
 API REST para cadastro de receitas de cerveja artesanal com estilos, maltes, lúpulos e fermentos.
 
